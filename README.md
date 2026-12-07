@@ -9,7 +9,7 @@ I build and evaluate machine learning systems, with a focus on document retrieva
 
 ## Applied ML
 
-- [eUdica](https://github.com/pavleraketic22/eUdica) — A team-built prototype for detecting phishing in Serbian-language emails. It combines rule-based checks with an ML ensemble. The link is to the public demo, not the detector source or training data.
+- [eUdica case study](case-studies/eudica.md) — A team-built prototype for detecting phishing in Serbian-language emails. It combines rule-based checks with an ML ensemble. [Public demo](https://github.com/pavleraketic22/eUdica).
 
 ## Data Science
 
